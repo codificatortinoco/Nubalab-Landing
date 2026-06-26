@@ -1,0 +1,266 @@
+.frame25-footer {
+  width: 100%;
+  background: #060621;
+}
+
+.frame25-footerInner {
+  display: grid;
+  grid-template-columns: minmax(320px, 1.45fr) 1fr 0.9fr auto;
+  grid-template-areas: "subscribe contact location social";
+  gap: 48px;
+  align-items: start;
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  padding: 48px 60px;
+}
+
+.frame25-footerSubscribe {
+  grid-area: subscribe;
+}
+
+.frame25-footerContact {
+  grid-area: contact;
+}
+
+.frame25-footerLocation {
+  grid-area: location;
+}
+
+.frame25-footerSocial {
+  grid-area: social;
+}
+
+.frame25-footerBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 12px;
+}
+
+.frame25-footerTitle {
+  margin: 0;
+  color: #ffffff;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.frame25-footerTitleLong {
+  display: inline;
+}
+
+.frame25-footerTitleShort {
+  display: none;
+}
+
+.frame25-footerForm {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  row-gap: 2px;
+}
+
+.frame25-footerLabel {
+  padding: 0 8px;
+  color: #ffffff;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.frame25-footerFormRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.frame25-footerInput {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 28px;
+  border: 1px solid #ffffff;
+  border-radius: 4px;
+  background: transparent;
+  padding: 4px 9px;
+  color: #ffffff;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.frame25-footerInput:focus-visible {
+  outline: 2px solid #4da0ec;
+  outline-offset: 2px;
+}
+
+.frame25-footerSubmit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  border: 0;
+  border-radius: 4px;
+  background: #4da0ec;
+  padding: 5px 10px;
+  color: #ffffff;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background-color 200ms ease;
+}
+
+.frame25-footerSubmit:hover,
+.frame25-footerSubmit:focus-visible {
+  background: #6bb4f3;
+  outline: none;
+}
+
+.frame25-footerInfoList {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.frame25-footerInfoItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.frame25-footerInfoItem:not(.is-static):hover,
+.frame25-footerInfoItem:not(.is-static):focus-visible {
+  color: #a9d2f7;
+  outline: none;
+}
+
+.frame25-footerIcon {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+}
+
+.frame25-footerIcon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.frame25-footerSocial {
+  align-items: center;
+}
+
+.frame25-footerSocialRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.frame25-footerSocialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #060621;
+  transition:
+    transform 180ms ease,
+    background-color 180ms ease;
+}
+
+.frame25-footerSocialLink.is-disabled {
+  cursor: default;
+}
+
+.frame25-footerSocialLink svg {
+  width: 24px;
+  height: 24px;
+}
+
+.frame25-footerSocialLink:hover,
+.frame25-footerSocialLink:focus-visible {
+  background: #d9ebfb;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+@media (max-width: 1180px) {
+  .frame25-footerInner {
+    grid-template-columns: 1.3fr 1fr;
+    grid-template-areas:
+      "subscribe contact"
+      "location social";
+    gap: 36px 48px;
+  }
+
+  .frame25-footerSocial {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 760px) {
+  .frame25-footerInner {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "contact location"
+      "contact social"
+      "subscribe subscribe";
+    gap: 18px 20px;
+    width: min(390px, 100%);
+    padding: 20px 12px;
+  }
+
+  .frame25-footerTitleLong {
+    display: none;
+  }
+
+  .frame25-footerTitleShort {
+    display: inline;
+  }
+
+  .frame25-footerSocial {
+    align-items: flex-start;
+  }
+
+  .frame25-footerSocial .frame25-footerTitle {
+    display: none;
+  }
+
+  .frame25-footerSocialRow {
+    gap: 7px;
+  }
+
+  .frame25-footerSocialLink {
+    width: 26px;
+    height: 26px;
+    border-radius: 5px;
+  }
+
+  .frame25-footerSocialLink svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .frame25-footerFormRow {
+    flex-wrap: nowrap;
+  }
+
+  .frame25-footerInput {
+    flex: 1 1 auto;
+    max-width: 264px;
+  }
+}

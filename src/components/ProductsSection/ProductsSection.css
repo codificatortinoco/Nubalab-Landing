@@ -1,0 +1,231 @@
+.products-section {
+  width: 100%;
+  background: #ffffff;
+}
+
+.products-sectionInner {
+  width: min(1366px, 100%);
+  margin: 0 auto;
+  padding: 48px 52px 88px;
+}
+
+.products-sectionTitle {
+  margin: 0 0 36px;
+  color: #060621;
+  font-family: Merriweather, Georgia, serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.products-cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 72px;
+  align-items: stretch;
+}
+
+.products-carouselDots {
+  display: none;
+}
+
+.products-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 331px;
+  padding: 18px 28px 26px;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background: #ffffff;
+  text-align: center;
+  transition:
+    transform 240ms ease,
+    background-color 240ms ease,
+    box-shadow 240ms ease,
+    border-color 240ms ease;
+}
+
+.products-card:hover,
+.products-card:focus-visible {
+  transform: translateY(-6px);
+  border-color: #d9d9d9;
+  background: #f5f5f5;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  outline: none;
+}
+
+.products-cardLogo {
+  margin-bottom: 26px;
+}
+
+.products-logoImage {
+  display: block;
+  width: 100%;
+  max-width: 232px;
+  height: auto;
+  object-fit: contain;
+}
+
+.products-cardDescription {
+  max-width: 250px;
+  color: #242424;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.35;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  transition:
+    opacity 200ms ease,
+    transform 240ms ease;
+}
+
+.products-card:hover .products-cardDescription,
+.products-card:focus-visible .products-cardDescription {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.products-cardButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #060621;
+  color: #ffffff;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition:
+    opacity 200ms ease,
+    background-color 200ms ease,
+    transform 240ms ease;
+}
+
+.products-card:hover .products-cardButton,
+.products-card:focus-visible .products-cardButton {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.products-cardButton:hover,
+.products-cardButton:focus-visible {
+  background: #13194b;
+  transform: translateY(-1px);
+  outline: none;
+}
+
+@media (max-width: 1180px) {
+  .products-sectionInner {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .products-cardGrid {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 900px) {
+  .products-sectionInner {
+    width: min(396px, 100%);
+    padding: 22px 0 6px;
+    overflow: hidden;
+  }
+
+  .products-sectionTitle {
+    margin-bottom: 24px;
+    font-size: 28px;
+    line-height: 1.2;
+    padding: 0 24px;
+  }
+
+  .products-cardGrid {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 0 60px;
+    scroll-padding-inline: 60px;
+    align-items: stretch;
+  }
+
+  .products-cardGrid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .products-card {
+    flex: 0 0 276px;
+    min-height: 247px;
+    padding: 18px 22px 24px;
+    border-color: #d9d9d9;
+    background: #f5f5f5;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+    scroll-snap-align: center;
+  }
+
+  .products-cardDescription {
+    max-width: 211px;
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .products-cardButton {
+    margin-top: 12px;
+    padding: 8px 14px;
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .products-cardLogo {
+    margin-bottom: 12px;
+  }
+
+  .products-logoImage {
+    max-width: 190px;
+  }
+
+  .products-carouselDots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 12px;
+  }
+
+  .products-carouselDot {
+    width: 10px;
+    height: 10px;
+    border: 0;
+    border-radius: 999px;
+    background: #02b7ff;
+    padding: 0;
+    cursor: pointer;
+    transition:
+      width 200ms ease,
+      background-color 200ms ease;
+  }
+
+  .products-carouselDot.is-active {
+    width: 50px;
+    background: #0178e4;
+  }
+}

@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+
+.propiedad1Variante1 {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 24px;
+  width: 322px;
+  height: 635px;
+
+  .frame134 {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: flex-end;
+    row-gap: 24px;
+
+    .frame133 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      padding-bottom: 119px;
+
+      .rectangle11 {
+        border-radius: 16px;
+        background: #0178e4;
+        width: 149px;
+        height: 159px;
+      }
+    }
+
+    .frame130 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      padding-bottom: 119px;
+
+      .rectangle112 {
+        border-radius: 16px;
+        background: #38f561;
+        width: 149px;
+        height: 159px;
+      }
+    }
+  }
+
+  .frame135 {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: flex-start;
+    row-gap: 24px;
+
+    .frame1332 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      padding-bottom: 119px;
+
+      .rectangle113 {
+        border-radius: 16px;
+        background: #8a38f5;
+        width: 149px;
+        height: 159px;
+      }
+    }
+
+    .frame131 {
+      display: flex;
+      flex-shrink: 0;
+      align-items: flex-start;
+      align-self: stretch;
+      padding-bottom: 119px;
+
+      .rectangle114 {
+        border-radius: 16px;
+        background: #f5c938;
+        width: 149px;
+        height: 159px;
+      }
+    }
+  }
+}

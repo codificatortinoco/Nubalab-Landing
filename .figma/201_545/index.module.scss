@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+.frame105 {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 8px;
+  width: 171px;
+  height: 130px;
+
+  .rectangle18 {
+    flex-shrink: 0;
+    align-self: stretch;
+    border-radius: 10px;
+    width: 141px;
+    height: 130px;
+  }
+
+  .rectangle19 {
+    flex-shrink: 0;
+    align-self: stretch;
+    border-radius: 10px;
+    width: 22px;
+    height: 130px;
+  }
+}
